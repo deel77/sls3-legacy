@@ -11,7 +11,7 @@ const chai = require('chai');
 const normalizeFiles = require('../../../../../../../lib/plugins/aws/lib/normalize-files');
 const AwsProvider = require('../../../../../../../lib/plugins/aws/provider');
 const AwsDeploy = require('../../../../../../../lib/plugins/aws/deploy/index');
-const Serverless = require('../../../../../../../lib/serverless');
+const Serverless = require('../../../../../../../lib/sls3-legacy');
 const { getTmpDirPath, createTmpDir } = require('../../../../../../utils/fs');
 const runServerless = require('../../../../../../utils/run-serverless');
 

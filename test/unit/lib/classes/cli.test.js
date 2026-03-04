@@ -2,7 +2,7 @@
 
 const chai = require('chai');
 const CLI = require('../../../../lib/classes/cli');
-const Serverless = require('../../../../lib/serverless');
+const Serverless = require('../../../../lib/sls3-legacy');
 
 const { expect } = chai;
 chai.use(require('sinon-chai'));

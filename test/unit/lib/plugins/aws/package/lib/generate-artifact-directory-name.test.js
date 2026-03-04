@@ -3,7 +3,7 @@
 const expect = require('chai').expect;
 const AwsPackage = require('../../../../../../../lib/plugins/aws/package/index');
 const AwsProvider = require('../../../../../../../lib/plugins/aws/provider');
-const Serverless = require('../../../../../../../lib/serverless');
+const Serverless = require('../../../../../../../lib/sls3-legacy');
 
 describe('#generateArtifactDirectoryName()', () => {
   let serverless;

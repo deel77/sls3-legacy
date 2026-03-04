@@ -2,7 +2,7 @@
 
 const expect = require('chai').expect;
 const Rollback = require('../../../../lib/plugins/rollback');
-const Serverless = require('../../../../lib/serverless');
+const Serverless = require('../../../../lib/sls3-legacy');
 
 describe('Rollback', () => {
   let rollback;

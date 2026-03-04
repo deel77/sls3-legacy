@@ -3,7 +3,7 @@
 const expect = require('chai').expect;
 const AwsProvider = require('../../../../../../../../lib/plugins/aws/provider');
 const AwsCompileSNSEvents = require('../../../../../../../../lib/plugins/aws/package/compile/events/sns');
-const Serverless = require('../../../../../../../../lib/serverless');
+const Serverless = require('../../../../../../../../lib/sls3-legacy');
 
 describe('AwsCompileSNSEvents', () => {
   let serverless;

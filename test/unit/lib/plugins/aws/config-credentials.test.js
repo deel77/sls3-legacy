@@ -9,7 +9,7 @@ const fse = require('fs-extra');
 const os = require('os');
 const path = require('path');
 const AwsConfigCredentials = require('../../../../../lib/plugins/aws/config-credentials');
-const Serverless = require('../../../../../lib/serverless');
+const Serverless = require('../../../../../lib/sls3-legacy');
 const runServerless = require('../../../../utils/run-serverless');
 
 const { expect } = chai;

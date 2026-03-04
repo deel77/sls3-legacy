@@ -1,6 +1,6 @@
 'use strict';
 
-const Serverless = require('../../../../lib/serverless');
+const Serverless = require('../../../../lib/sls3-legacy');
 const fse = require('fs-extra');
 const path = require('path');
 const { expect } = require('chai');

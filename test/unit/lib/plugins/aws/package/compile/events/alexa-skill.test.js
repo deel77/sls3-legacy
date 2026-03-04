@@ -5,7 +5,7 @@
 const expect = require('chai').expect;
 const AwsProvider = require('../../../../../../../../lib/plugins/aws/provider');
 const AwsCompileAlexaSkillEvents = require('../../../../../../../../lib/plugins/aws/package/compile/events/alexa-skill');
-const Serverless = require('../../../../../../../../lib/serverless');
+const Serverless = require('../../../../../../../../lib/sls3-legacy');
 
 describe('AwsCompileAlexaSkillEvents', () => {
   let serverless;

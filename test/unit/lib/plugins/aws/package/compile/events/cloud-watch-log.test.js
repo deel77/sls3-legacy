@@ -3,7 +3,7 @@
 const expect = require('chai').expect;
 const AwsProvider = require('../../../../../../../../lib/plugins/aws/provider');
 const AwsCompileCloudWatchLogEvents = require('../../../../../../../../lib/plugins/aws/package/compile/events/cloud-watch-log');
-const Serverless = require('../../../../../../../../lib/serverless');
+const Serverless = require('../../../../../../../../lib/sls3-legacy');
 const runServerless = require('../../../../../../../utils/run-serverless');
 
 describe('AwsCompileCloudWatchLogEvents', () => {

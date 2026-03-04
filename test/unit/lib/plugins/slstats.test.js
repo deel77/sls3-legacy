@@ -3,7 +3,7 @@
 const expect = require('chai').expect;
 const sinon = require('sinon');
 const SlStats = require('../../../../lib/plugins/slstats');
-const Serverless = require('../../../../lib/serverless');
+const Serverless = require('../../../../lib/sls3-legacy');
 const config = require('@serverless/utils/config');
 
 describe('SlStats', () => {

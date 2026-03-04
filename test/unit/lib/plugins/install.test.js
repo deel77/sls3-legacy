@@ -1,7 +1,7 @@
 'use strict';
 
 const chai = require('chai');
-const Serverless = require('../../../../lib/serverless');
+const Serverless = require('../../../../lib/sls3-legacy');
 const Install = require('../../../../lib/plugins/install.js');
 const sinon = require('sinon');
 const download = require('../../../../lib/utils/download-template-from-repo');

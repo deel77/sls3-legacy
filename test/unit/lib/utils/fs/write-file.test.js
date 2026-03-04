@@ -1,7 +1,7 @@
 'use strict';
 
 const fsp = require('fs').promises;
-const Serverless = require('../../../../../lib/serverless');
+const Serverless = require('../../../../../lib/sls3-legacy');
 const chai = require('chai');
 const writeFile = require('../../../../../lib/utils/fs/write-file');
 const readFile = require('../../../../../lib/utils/fs/read-file');

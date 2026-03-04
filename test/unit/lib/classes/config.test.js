@@ -2,7 +2,7 @@
 
 const expect = require('chai').expect;
 const Config = require('../../../../lib/classes/config');
-const Serverless = require('../../../../lib/serverless');
+const Serverless = require('../../../../lib/sls3-legacy');
 
 const serverless = new Serverless({ commands: [], options: {} });
 

@@ -6,7 +6,7 @@ chai.use(require('chai-as-promised'));
 
 const { expect } = chai;
 
-const Serverless = require('../../../lib/serverless');
+const Serverless = require('../../../lib/sls3-legacy');
 const semverRegex = require('semver-regex');
 
 const YamlParser = require('../../../lib/classes/yaml-parser');

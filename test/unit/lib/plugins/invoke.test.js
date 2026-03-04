@@ -3,7 +3,7 @@
 const chai = require('chai');
 const overrideEnv = require('process-utils/override-env');
 const Invoke = require('../../../../lib/plugins/invoke');
-const Serverless = require('../../../../lib/serverless');
+const Serverless = require('../../../../lib/sls3-legacy');
 
 chai.use(require('chai-as-promised'));
 

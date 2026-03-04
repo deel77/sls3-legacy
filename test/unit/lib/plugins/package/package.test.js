@@ -2,7 +2,7 @@
 
 const chai = require('chai');
 const Package = require('../../../../../lib/plugins/package/package');
-const Serverless = require('../../../../../lib/serverless');
+const Serverless = require('../../../../../lib/sls3-legacy');
 const sinon = require('sinon');
 
 // Configure chai

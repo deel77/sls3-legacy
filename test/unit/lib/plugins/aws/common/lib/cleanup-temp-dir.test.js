@@ -3,7 +3,7 @@
 const chai = require('chai');
 const path = require('path');
 const Package = require('../../../../../../../lib/plugins/aws/common/index');
-const Serverless = require('../../../../../../../lib/serverless');
+const Serverless = require('../../../../../../../lib/sls3-legacy');
 const { getTmpDirPath } = require('../../../../../../utils/fs');
 
 chai.use(require('chai-as-promised'));

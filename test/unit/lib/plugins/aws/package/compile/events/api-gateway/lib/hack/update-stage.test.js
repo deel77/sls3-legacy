@@ -6,7 +6,7 @@
 const chai = require('chai');
 const sinon = require('sinon');
 const _ = require('lodash');
-const Serverless = require('../../../../../../../../../../../lib/serverless');
+const Serverless = require('../../../../../../../../../../../lib/sls3-legacy');
 const AwsProvider = require('../../../../../../../../../../../lib/plugins/aws/provider');
 const {
   updateStage,

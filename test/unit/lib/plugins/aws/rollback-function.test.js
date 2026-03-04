@@ -2,7 +2,7 @@
 
 const expect = require('chai').expect;
 const sinon = require('sinon');
-const Serverless = require('../../../../../lib/serverless');
+const Serverless = require('../../../../../lib/sls3-legacy');
 const AwsProvider = require('../../../../../lib/plugins/aws/provider');
 const CLI = require('../../../../../lib/classes/cli');
 const proxyquire = require('proxyquire');

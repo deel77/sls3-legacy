@@ -3,7 +3,7 @@
 const chai = require('chai');
 const sinon = require('sinon');
 const PluginList = require('../../../../../lib/plugins/plugin/list');
-const Serverless = require('../../../../../lib/serverless');
+const Serverless = require('../../../../../lib/sls3-legacy');
 const CLI = require('../../../../../lib/classes/cli');
 
 chai.use(require('sinon-chai'));

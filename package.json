@@ -1,6 +1,6 @@
 {
   "name": "sls3-legacy",
-  "version": "3.41.1",
+  "version": "3.42.0",
   "description": "SLS3 Legacy - A fork of Serverless Framework v3",
   "preferGlobal": true,
   "author": "Dominik Lakatos",
