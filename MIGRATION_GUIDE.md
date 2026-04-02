@@ -26,7 +26,7 @@ If your project lists Serverless as a local dependency:
 
 ```diff json
 -  "serverless": "^3.40.0",
-+  "sls3-legacy": "^3.42.0",
++  "sls3-legacy": "^3.42.1",
 ```
 
 <small>The last official v3 release was `3.40.0`; `3.41.1` was the first SLS3‑Legacy release.</small>
